@@ -62,6 +62,42 @@
   color: {{ section.settings.heading_color | default: section.settings.text_color | default: '#000000' }};
 }
 
+
+#shopify-section-{{ section.id }} .wentz-featured-lockup {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  column-gap: var(--spacing-6);
+  row-gap: var(--spacing-4);
+  width: max-content;
+  max-width: calc(100% - var(--container-gutter) * 2);
+  color: {{ section.settings.heading_color | default: section.settings.text_color | default: '#000000' }};
+}
+
+#shopify-section-{{ section.id }} .wentz-featured-lockup h2 {
+  grid-column: 1 / -1;
+  overflow-wrap: anywhere;
+}
+
+#shopify-section-{{ section.id }} .wentz-featured-caption {
+  margin: 0;
+  font-family: var(--text-font-family);
+  font-size: var(--text-h6);
+  font-weight: var(--text-font-weight);
+  line-height: 1.15;
+}
+
+#shopify-section-{{ section.id }} .wentz-featured-caption--left {
+  grid-column: 1;
+  grid-row: 1;
+  text-align: left;
+}
+
+#shopify-section-{{ section.id }} .wentz-featured-caption--right {
+  grid-column: 2;
+  grid-row: 1;
+  text-align: right;
+}
+
 /* WENTZ — Featured Collection Heading Alignment */
 
 {% if section.settings.heading_alignment == 'center' %}
@@ -208,9 +244,19 @@
     <div class="{% if section.settings.show_progress_bar %}scrollable-with-controls{% else %}floating-controls-container{% endif %}">
       {%- if section.settings.overlay_heading and section.settings.title != blank -%}
   <div class="wentz-featured-overlay">
-    <h2 class="{{ section.settings.heading_size }}">
-      {{ section.settings.title | escape }}
-    </h2>
+    {%- if section.settings.overlay_caption_left != blank or section.settings.overlay_caption_right != blank -%}
+      <div class="wentz-featured-lockup">
+        {%- if section.settings.overlay_caption_left != blank -%}
+          <p class="wentz-featured-caption wentz-featured-caption--left">{{ section.settings.overlay_caption_left | escape | newline_to_br }}</p>
+        {%- endif -%}
+        {%- if section.settings.overlay_caption_right != blank -%}
+          <p class="wentz-featured-caption wentz-featured-caption--right">{{ section.settings.overlay_caption_right | escape | newline_to_br }}</p>
+        {%- endif -%}
+        <h2 class="{{ section.settings.heading_size }}">{{ section.settings.title | escape }}</h2>
+      </div>
+    {%- else -%}
+      <h2 class="{{ section.settings.heading_size }}">{{ section.settings.title | escape }}</h2>
+    {%- endif -%}
   </div>
 {%- endif -%}
       {%- assign scroll_area_id = 'wentz-loop-' | append: section.id -%}
@@ -334,8 +380,13 @@
   "class": "shopify-section--featured-collection-2",
   "tag": "section",
   "disabled_on": {
-    "templates": ["password"],
-    "groups": ["header", "custom.overlay"]
+    "templates": [
+      "password"
+    ],
+    "groups": [
+      "header",
+      "custom.overlay"
+    ]
   },
   "settings": [
     {
@@ -423,25 +474,37 @@
       "default": false
     },
     {
-  "type": "select",
-  "id": "heading_alignment",
-  "label": "Heading alignment",
-  "options": [
-    {
-      "value": "left",
-      "label": "Left"
+      "type": "textarea",
+      "id": "overlay_caption_left",
+      "label": "Texto acima do título — esquerda",
+      "info": "Exibido com o título sobreposto. Use Enter para separar as linhas."
     },
     {
-      "value": "center",
-      "label": "Center"
+      "type": "textarea",
+      "id": "overlay_caption_right",
+      "label": "Texto acima do título — direita",
+      "info": "Exibido com o título sobreposto. Use Enter para separar as linhas."
     },
     {
-      "value": "right",
-      "label": "Right"
-    }
-  ],
-  "default": "left"
-},
+      "type": "select",
+      "id": "heading_alignment",
+      "label": "Heading alignment",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "center",
+          "label": "Center"
+        },
+        {
+          "value": "right",
+          "label": "Right"
+        }
+      ],
+      "default": "left"
+    },
     {
       "type": "select",
       "id": "heading_size",
@@ -539,7 +602,7 @@
       "type": "text",
       "id": "configurator_variant_title",
       "label": "Configurator variant title",
-      "default": "Configurador 3D"    
+      "default": "Configurador 3D"
     }
   ],
   "presets": [
