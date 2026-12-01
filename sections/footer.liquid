@@ -115,10 +115,17 @@
 
                         <label style="display: grid; gap: 0.375rem;">
                           <span>{% if request.locale.iso_code contains 'pt' %}Idioma da newsletter{% else %}Newsletter language{% endif %}</span>
-                          <select name="contact[tags]" style="width: 100%; border: 1px solid currentColor; background: transparent; color: inherit; padding: 0.625rem;">
-                            <option value="newsletter">Português</option>
-                            <option value="newsletter,ENGLISH">English</option>
-                          </select>
+                          <span class="form-control">
+                            <select class="select is-floating" name="contact[tags]" style="padding-block-start: 0; color: rgb(var(--input-text-color, var(--text-color)) / .5);">
+                              <option value="newsletter">Português</option>
+                              <option value="newsletter,ENGLISH">English</option>
+                            </select>
+                            <span class="self-submit-button" aria-hidden="true" style="pointer-events: none;">
+                              <span class="circle-chevron" style="transform: rotate(90deg);">
+                                {%- render 'icon' with 'chevron-right-small' -%}
+                              </span>
+                            </span>
+                          </span>
                         </label>
 
                         {%- capture label -%}{{ 'general.newsletter.email' | t }}{%- endcapture -%}
