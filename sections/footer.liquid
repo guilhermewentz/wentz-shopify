@@ -113,7 +113,13 @@
                           {%- render 'banner', content: error_message, status: 'error' -%}
                         {%- endif -%}
 
-                        <input type="hidden" name="contact[tags]" value="newsletter">
+                        <label style="display: grid; gap: 0.375rem;">
+                          <span>{% if request.locale.iso_code contains 'pt' %}Idioma da newsletter{% else %}Newsletter language{% endif %}</span>
+                          <select name="contact[tags]" style="width: 100%; border: 1px solid currentColor; background: transparent; color: inherit; padding: 0.625rem;">
+                            <option value="newsletter">Português</option>
+                            <option value="newsletter,ENGLISH">English</option>
+                          </select>
+                        </label>
 
                         {%- capture label -%}{{ 'general.newsletter.email' | t }}{%- endcapture -%}
                         {%- render 'input', name: 'contact[email]', label: label, type: 'email', required: true, autocomplete: 'email', enterkeyhint: 'send', self_submit: true -%}
