@@ -65,8 +65,7 @@
 
 #shopify-section-{{ section.id }} .wentz-featured-lockup {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  column-gap: var(--spacing-6);
+  grid-template-columns: minmax(0, 1fr);
   row-gap: var(--spacing-4);
   width: max-content;
   max-width: calc(100% - var(--container-gutter) * 2);
@@ -74,7 +73,11 @@
 }
 
 #shopify-section-{{ section.id }} .wentz-featured-lockup h2 {
-  grid-column: 1 / -1;
+  grid-column: 1;
+  grid-row: 2;
+  justify-self: center;
+  width: max-content;
+  max-width: 100%;
   overflow-wrap: anywhere;
 }
 
@@ -93,7 +96,7 @@
 }
 
 #shopify-section-{{ section.id }} .wentz-featured-caption--right {
-  grid-column: 2;
+  grid-column: 1;
   grid-row: 1;
   text-align: right;
 }
