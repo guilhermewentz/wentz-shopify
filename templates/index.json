@@ -209,9 +209,11 @@
         "subheading": "",
         "title": "WENTZ[ICONS]",
         "overlay_heading": true,
+        "overlay_caption_left": "AN ARCHIVE\nOF TIMELESS\nDESIGN",
+        "overlay_caption_right": "SELECTED WORKS\n[2016–2021]\nWENTZ ©",
         "heading_alignment": "center",
         "heading_size": "h0",
-        "content": "<p>UMA SELEÇÃO DE ÍCONES DA MARCA</p>",
+        "content": "",
         "link_url": "",
         "link_text": "VER TODOS",
         "background": "",
@@ -221,9 +223,7 @@
         "heading_gradient": "",
         "product_card_background": "",
         "product_card_text_color": "",
-        "configurator_variant_title": "Configurador 3D",
-        "overlay_caption_left": "AN ARCHIVE\nOF TIMELESS\nDESIGN",
-        "overlay_caption_right": "SELECTED WORKS\n[2016–2021]\nWENTZ ©"
+        "configurator_variant_title": "Configurador 3D"
       }
     },
     "custom_liquid_kD3JPG": {
