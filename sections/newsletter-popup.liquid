@@ -40,7 +40,7 @@
                 {%- render 'banner', status: 'error', content: content -%}
               {%- endif -%}
 
-              <div class="fieldset">
+              <div class="fieldset gap-2">
                 <label style="display: grid; gap: 0.375rem;">
                   <span class="text-subdued">{% if request.locale.iso_code contains 'pt' %}Idioma da newsletter{% else %}Newsletter language{% endif %}</span>
                   <span class="form-control">
