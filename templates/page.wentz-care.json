@@ -23,7 +23,7 @@
         "heading_xhnxkn": {
           "type": "heading",
           "settings": {
-            "text": "WENTZ [CARE]",
+            "text": "WENTZ[CARE]",
             "richtext_heading": "",
             "heading_tag": "h1",
             "desktop_color_heading": "#ffffff",
@@ -33,7 +33,7 @@
         "richtext_eJtBTF": {
           "type": "richtext",
           "settings": {
-            "content": "<p>PARA ACOMPANHAR SUA PEÇA AO LONGO DO TEMPO</p>"
+            "content": "<p>ENCONTRE AQUI INFORMAÇÕES PARA CUIDAR DE SUA PEÇA DESDE O PRIMEIRO DIA</p>"
           }
         }
       },
@@ -57,14 +57,27 @@
         "overlay_opacity": 30
       }
     },
+    "custom_liquid_HYYrE6": {
+      "type": "custom-liquid",
+      "name": "Space",
+      "settings": {
+        "full_width": true,
+        "remove_vertical_spacing": false,
+        "remove_horizontal_spacing": false,
+        "liquid": "<div style=\"height:100px;\"></div>",
+        "background": "",
+        "background_gradient": "",
+        "text_color": ""
+      }
+    },
     "newsletter_zfTApd": {
       "type": "newsletter",
       "name": "Newsletter",
       "settings": {
-        "full_width": true,
+        "full_width": false,
         "show_icon": false,
         "title": "CADASTRE-SE",
-        "content": "<p>Write something about what your customers will receive by subscribing to your newsletter.</p>",
+        "content": "<p>Faça parte de nossa comunidade e receba 10% de desconto para comprar sua próxima peça WENTZ através do site.</p>",
         "button_text": "Subscribe",
         "subtext": "",
         "background": "",
@@ -100,6 +113,7 @@
       "block_order": [
         "richtext_YKKc6R"
       ],
+      "disabled": true,
       "name": "Rich text",
       "settings": {
         "full_width": true,
@@ -189,6 +203,7 @@
   "order": [
     "main",
     "image_with_text_overlay_Jhedp9",
+    "custom_liquid_HYYrE6",
     "newsletter_zfTApd",
     "custom_liquid_WbPE4F",
     "rich_text_fiHjyi",
