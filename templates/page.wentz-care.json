@@ -49,7 +49,7 @@
         "enable_parallax": false,
         "image_size": "auto",
         "image": "shopify://shop_images/WENTZ-CARE.jpg",
-        "mobile_image": "shopify://shop_images/WENTZ-CARE.jpg",
+        "mobile_image": "shopify://shop_images/WENTZ-CARE_mobile.jpg",
         "mobile_text_position": "place-self-center text-center",
         "desktop_text_position": "sm:place-self-center sm:text-center",
         "text_color": "#ffffff",
@@ -188,7 +188,7 @@
       ],
       "name": "Text with icons",
       "settings": {
-        "full_width": false,
+        "full_width": true,
         "stack_on_mobile": true,
         "title": "",
         "heading_tag": "h1",
