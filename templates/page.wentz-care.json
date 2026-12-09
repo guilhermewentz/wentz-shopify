@@ -70,6 +70,39 @@
         "text_color": ""
       }
     },
+    "179685489130f2b078": {
+      "type": "apps",
+      "blocks": {
+        "forms_inline_FDrqpf": {
+          "type": "shopify://apps/forms/blocks/inline/8744a304-fcb1-4347-b211-bb6b4759a76a",
+          "settings": {
+            "form_id": "1302901",
+            "text_color": "#202020",
+            "button_background_color": "#202020",
+            "button_label_color": "#FFFFFF",
+            "links_color": "#1878B9",
+            "errors_color": "#E02229",
+            "text_alignment": "center",
+            "form_alignment": "center",
+            "padding_top": 0,
+            "padding_bottom": 24,
+            "padding_right": 0,
+            "padding_left": 0
+          }
+        }
+      },
+      "block_order": [
+        "forms_inline_FDrqpf"
+      ],
+      "settings": {
+        "full_width": true,
+        "remove_vertical_spacing": false,
+        "remove_horizontal_spacing": false,
+        "background": "",
+        "background_gradient": "",
+        "text_color": ""
+      }
+    },
     "newsletter_zfTApd": {
       "type": "newsletter",
       "name": "Newsletter",
@@ -204,6 +237,7 @@
     "main",
     "image_with_text_overlay_Jhedp9",
     "custom_liquid_HYYrE6",
+    "179685489130f2b078",
     "newsletter_zfTApd",
     "custom_liquid_WbPE4F",
     "rich_text_fiHjyi",
