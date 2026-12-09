@@ -73,13 +73,9 @@ NOTE TO DEVELOPERS: welcome to Impact theme! We hope that you will enjoy editing
     {{ content_for_header }}
 
     {{- 'theme.css' | asset_url | stylesheet_tag: preload: true -}}
-    {%- assign is_wentz_care = false -%}
-    {%- if template.name == 'page' and template.suffix == 'wentz-care' -%}
-      {%- assign is_wentz_care = true -%}
-    {%- endif -%}
-    {%- if request.page_type == 'index' or is_wentz_care -%}
+    {%- if request.page_type == 'index' -%}
       {{- 'homepage-banner-link.css' | asset_url | stylesheet_tag -}}
-      <script src="{{ 'homepage-scroll-cue.js' | asset_url }}" defer{% if is_wentz_care %} data-wentz-care{% endif %}></script>
+      <script src="{{ 'homepage-scroll-cue.js' | asset_url }}" defer></script>
     {%- endif -%}
   </head>
 
