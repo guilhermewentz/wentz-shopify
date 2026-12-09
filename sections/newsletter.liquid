@@ -36,11 +36,21 @@
 
     {%- assign newsletter_form_id = 'newsletter-form-' | append: section.id -%}
 
-    {%- form 'customer', id: newsletter_form_id, class: 'form' -%}
+    {%- liquid
+      assign is_care_newsletter = false
+      assign newsletter_return_to = nil
+
+      if template.name == 'page' and template.suffix == 'wentz-care'
+        assign is_care_newsletter = true
+        assign newsletter_return_to = request.path | append: '?view=wentz-care' | append: '#' | append: newsletter_form_id
+      endif
+    -%}
+
+    {%- form 'customer', id: newsletter_form_id, class: 'form', return_to: newsletter_return_to -%}
       {%- if form.posted_successfully? -%}
         {%- assign success_message = 'general.newsletter.subscribed_successfully' | t -%}
         {%- render 'banner', content: success_message, status: 'success' -%}
-        {%- if template.name == 'page' and template.suffix == 'wentz-care' -%}
+        {%- if is_care_newsletter -%}
           <p>
             {%- if request.locale.iso_code contains 'pt' -%}
               Use o código <strong>WENTZCARE10</strong> para receber 10% de desconto em um pedido online. No checkout, use o mesmo e-mail do cadastro.
@@ -55,7 +65,7 @@
           {%- render 'banner', content: error_message, status: 'error' -%}
         {%- endif -%}
 
-        {%- if template.name == 'page' and template.suffix == 'wentz-care' -%}
+        {%- if is_care_newsletter -%}
           <label style="display: grid; gap: 0.375rem;">
             <span class="text-subdued">{% if request.locale.iso_code contains 'pt' %}Idioma da newsletter{% else %}Newsletter language{% endif %}</span>
             <span class="form-control">
