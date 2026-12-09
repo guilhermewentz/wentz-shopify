@@ -118,7 +118,8 @@
         "text_color": "",
         "button_background": "",
         "button_text_color": ""
-      }
+      },
+      "disabled": true
     },
     "custom_liquid_WbPE4F": {
       "type": "custom-liquid",
