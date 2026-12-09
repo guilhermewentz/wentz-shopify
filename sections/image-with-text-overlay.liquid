@@ -1,3 +1,8 @@
+{%- if template.name == 'page' and template.suffix == 'wentz-care' -%}
+  {{- 'homepage-banner-link.css' | asset_url | stylesheet_tag -}}
+  <script src="{{ 'homepage-scroll-cue.js' | asset_url }}" defer data-wentz-care></script>
+{%- endif -%}
+
 {%- unless section.settings.full_width -%}
   {%- render 'section-spacing-collapsing' -%}
 {%- endunless -%}
