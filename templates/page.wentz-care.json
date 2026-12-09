@@ -17,45 +17,61 @@
         "heading_size": "h6"
       }
     },
-    "rich_text_Y7jKdh": {
-      "type": "rich-text",
+    "image_with_text_overlay_Jhedp9": {
+      "type": "image-with-text-overlay",
       "blocks": {
-        "subheading_Vy9kUz": {
-          "type": "subheading",
-          "disabled": true,
-          "settings": {
-            "text": "Subheading"
-          }
-        },
-        "heading_bffM4k": {
+        "heading_xhnxkn": {
           "type": "heading",
           "settings": {
-            "text": "WENTZ[CARE]",
+            "text": "WENTZ [CARE]",
+            "richtext_heading": "",
             "heading_tag": "h1",
-            "text_color": "",
-            "gradient": ""
+            "desktop_color_heading": "#ffffff",
+            "mobile_color_heading": "#ffffff"
           }
         },
-        "richtext_C36hrj": {
+        "richtext_eJtBTF": {
           "type": "richtext",
           "settings": {
-            "content": "<p>Para acompanhar sua peça ao longo do tempo.</p>"
+            "content": "<p>PARA ACOMPANHAR SUA PEÇA AO LONGE DO TEMPO</p>"
           }
         }
       },
       "block_order": [
-        "subheading_Vy9kUz",
-        "heading_bffM4k",
-        "richtext_C36hrj"
+        "heading_xhnxkn",
+        "richtext_eJtBTF"
       ],
-      "name": "Rich text",
+      "name": "Image with text overlay",
+      "settings": {
+        "banner_link": "",
+        "full_width": true,
+        "allow_transparent_header": false,
+        "enable_parallax": false,
+        "image_size": "auto",
+        "image": "shopify://shop_images/WENTZ-CARE.jpg",
+        "mobile_image": "shopify://shop_images/WENTZ-CARE.jpg",
+        "mobile_text_position": "place-self-center text-center",
+        "desktop_text_position": "sm:place-self-center sm:text-center",
+        "text_color": "#ffffff",
+        "overlay_color": "#000000",
+        "overlay_opacity": 30
+      }
+    },
+    "newsletter_zfTApd": {
+      "type": "newsletter",
+      "name": "Newsletter",
       "settings": {
         "full_width": true,
-        "content_width": "small",
-        "text_position": "center",
+        "show_icon": false,
+        "title": "CADASTRA-SE",
+        "content": "<p>Write something about what your customers will receive by subscribing to your newsletter.</p>",
+        "button_text": "Subscribe",
+        "subtext": "",
         "background": "",
         "background_gradient": "",
-        "text_color": ""
+        "text_color": "",
+        "button_background": "",
+        "button_text_color": ""
       }
     },
     "custom_liquid_WbPE4F": {
@@ -71,9 +87,45 @@
         "text_color": ""
       }
     },
+    "rich_text_fiHjyi": {
+      "type": "rich-text",
+      "blocks": {
+        "richtext_YKKc6R": {
+          "type": "richtext",
+          "settings": {
+            "content": "<p>ENCONTRE AS INFORMAÇÕES QUE PRECISA PARA SEU PRODUTO WENTZ</p>"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_YKKc6R"
+      ],
+      "name": "Rich text",
+      "settings": {
+        "full_width": true,
+        "content_width": "small",
+        "text_position": "center",
+        "background": "",
+        "background_gradient": "",
+        "text_color": ""
+      }
+    },
     "text_with_icons_4ar37L": {
       "type": "text-with-icons",
       "blocks": {
+        "item_qhFCXk": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-file",
+            "mobile_icon_width": 24,
+            "icon_width": 24,
+            "icon_background_type": "none",
+            "icon_background": "",
+            "icon_color": "",
+            "title": "MANUAIS",
+            "content": "<p>Manuais de montagem e instalação<br/><a href=\"/pages/manuais\" title=\"Manuais\">Acessar página</a></p>"
+          }
+        },
         "item_XqJ8Pk": {
           "type": "item",
           "settings": {
@@ -115,13 +167,14 @@
         }
       },
       "block_order": [
+        "item_qhFCXk",
         "item_XqJ8Pk",
         "item_VWJFn4",
         "item_fLKPGd"
       ],
       "name": "Text with icons",
       "settings": {
-        "full_width": true,
+        "full_width": false,
         "stack_on_mobile": true,
         "title": "",
         "heading_tag": "h1",
@@ -135,8 +188,10 @@
   },
   "order": [
     "main",
-    "rich_text_Y7jKdh",
+    "image_with_text_overlay_Jhedp9",
+    "newsletter_zfTApd",
     "custom_liquid_WbPE4F",
+    "rich_text_fiHjyi",
     "text_with_icons_4ar37L"
   ]
 }
