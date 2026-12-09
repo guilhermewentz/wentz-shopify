@@ -9,6 +9,54 @@
  */
 {
   "sections": {
+    "image_with_text_overlay_eUeMqp": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "heading_J4WLFg": {
+          "type": "heading",
+          "settings": {
+            "text": "",
+            "richtext_heading": "<p>THE GIFT EDIT</p>",
+            "heading_tag": "h0",
+            "desktop_color_heading": "#ffffff",
+            "mobile_color_heading": "#ffffff"
+          }
+        },
+        "button_q7YbDF": {
+          "type": "button",
+          "settings": {
+            "style": "link",
+            "size": "h6",
+            "text": "DESCUBRA UMA SELEÇÃO DE OBJETOS PARA PRESENTEAR",
+            "url": "shopify://collections/the-gift-edit",
+            "background": "#000000",
+            "text_color": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "heading_J4WLFg",
+        "button_q7YbDF"
+      ],
+      "custom_css": [
+        "@media (hover: hover) and (pointer: fine) {.content-over-media > :last-child {opacity: 0; transition: opacity 0.4s ease; } .content-over-media:hover > :last-child {opacity: 1; }}"
+      ],
+      "name": "Image with text overlay",
+      "settings": {
+        "banner_link": "shopify://collections/the-gift-edit",
+        "full_width": true,
+        "allow_transparent_header": true,
+        "enable_parallax": false,
+        "image_size": "fill",
+        "image": "shopify://shop_images/WENTZ_the_gift_edit_2026_5aba9c96-4c27-48b5-bf68-580a99160983.jpg",
+        "mobile_image": "shopify://shop_images/WENTZ_the_gift_edit_2026_mobile.jpg",
+        "mobile_text_position": "place-self-center text-center",
+        "desktop_text_position": "sm:place-self-center sm:text-center",
+        "text_color": "#ffffff",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0
+      }
+    },
     "video_D6B8ag": {
       "type": "video",
       "blocks": {
@@ -74,13 +122,6 @@
             "mobile_color_heading": "#ffffff"
           }
         },
-        "subheading_fmCWJD": {
-          "type": "subheading",
-          "disabled": true,
-          "settings": {
-            "text": "SOFÁ DOBRA COM NOVOS MÓDULOS E TECIDOS"
-          }
-        },
         "button_kgqLjp": {
           "type": "button",
           "settings": {
@@ -95,7 +136,6 @@
       },
       "block_order": [
         "heading_QPtXRh",
-        "subheading_fmCWJD",
         "button_kgqLjp"
       ],
       "custom_css": [
@@ -120,13 +160,6 @@
     "image_with_text_overlay_rhmbN4": {
       "type": "image-with-text-overlay",
       "blocks": {
-        "subheading_TbL9yd": {
-          "type": "subheading",
-          "disabled": true,
-          "settings": {
-            "text": "MÓVEIS"
-          }
-        },
         "heading_VM787d": {
           "type": "heading",
           "settings": {
@@ -150,7 +183,6 @@
         }
       },
       "block_order": [
-        "subheading_TbL9yd",
         "heading_VM787d",
         "button_P9WrEW"
       ],
@@ -175,6 +207,7 @@
     },
     "custom_liquid_CiDGFH": {
       "type": "custom-liquid",
+      "disabled": true,
       "name": "Space",
       "settings": {
         "full_width": true,
@@ -224,10 +257,12 @@
         "product_card_background": "",
         "product_card_text_color": "",
         "configurator_variant_title": "Configurador 3D"
-      }
+      },
+      "disabled": true
     },
     "custom_liquid_kD3JPG": {
       "type": "custom-liquid",
+      "disabled": true,
       "name": "Space",
       "settings": {
         "full_width": true,
@@ -237,6 +272,55 @@
         "background": "",
         "background_gradient": "",
         "text_color": ""
+      }
+    },
+    "slideshow_wWzY7g": {
+      "type": "slideshow",
+      "blocks": {
+        "image_wYdfm4": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/WENTZ-galeria-banner-3.jpg",
+            "mobile_image": "shopify://shop_images/WENTZ-galeria-banner-3-mobile.jpg",
+            "content_max_width": 780,
+            "mobile_text_position": "place-self-center text-center",
+            "desktop_text_position": "sm:place-self-center sm:text-center",
+            "subheading": "",
+            "title": "WENTZ[GALERIA]",
+            "heading_tag": "h0",
+            "button_text": "VISITE",
+            "banner_link": "shopify://pages/wentzgaleria",
+            "button_link": "shopify://pages/wentzgaleria",
+            "size": "h6",
+            "style": "link",
+            "text_color": "#ffffff",
+            "button_background": "#000000",
+            "button_text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0,
+            "background": "",
+            "background_gradient": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_wYdfm4"
+      ],
+      "custom_css": [
+        "@media (hover: hover) and (pointer: fine) {.content-over-media > :last-child {opacity: 0; transition: opacity 0.4s ease; } .content-over-media:hover > :last-child {opacity: 1; }}"
+      ],
+      "name": "Slideshow",
+      "settings": {
+        "full_width": true,
+        "allow_transparent_header": false,
+        "show_initial_transition": false,
+        "image_size": "fill",
+        "controls_type": "dots",
+        "transition_type": "fade_with_text",
+        "autoplay": false,
+        "cycle_speed": 6,
+        "background": "#f2f2f2",
+        "background_gradient": ""
       }
     },
     "image_link_AQWPBe": {
@@ -398,58 +482,10 @@
         "heading_color": "",
         "heading_gradient": ""
       }
-    },
-    "slideshow_wWzY7g": {
-      "type": "slideshow",
-      "blocks": {
-        "image_wYdfm4": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/WENTZ-galeria-banner-3.jpg",
-            "mobile_image": "shopify://shop_images/WENTZ-galeria-banner-3-mobile.jpg",
-            "content_max_width": 780,
-            "mobile_text_position": "place-self-center text-center",
-            "desktop_text_position": "sm:place-self-center sm:text-center",
-            "subheading": "",
-            "title": "WENTZ[GALERIA]",
-            "heading_tag": "h0",
-            "button_text": "VISITE",
-            "banner_link": "shopify://pages/wentzgaleria",
-            "button_link": "shopify://pages/wentzgaleria",
-            "size": "h6",
-            "style": "link",
-            "text_color": "#ffffff",
-            "button_background": "#000000",
-            "button_text_color": "#ffffff",
-            "overlay_color": "#000000",
-            "overlay_opacity": 0,
-            "background": "",
-            "background_gradient": ""
-          }
-        }
-      },
-      "block_order": [
-        "image_wYdfm4"
-      ],
-      "custom_css": [
-        "@media (hover: hover) and (pointer: fine) {.content-over-media > :last-child {opacity: 0; transition: opacity 0.4s ease; } .content-over-media:hover > :last-child {opacity: 1; }}"
-      ],
-      "name": "Slideshow",
-      "settings": {
-        "full_width": true,
-        "allow_transparent_header": false,
-        "show_initial_transition": false,
-        "image_size": "fill",
-        "controls_type": "dots",
-        "transition_type": "fade_with_text",
-        "autoplay": false,
-        "cycle_speed": 6,
-        "background": "#f2f2f2",
-        "background_gradient": ""
-      }
     }
   },
   "order": [
+    "image_with_text_overlay_eUeMqp",
     "video_D6B8ag",
     "image_with_text_overlay_DeArtq",
     "image_with_text_overlay_rhmbN4",
