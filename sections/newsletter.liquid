@@ -90,6 +90,19 @@
 
         {%- if is_care_newsletter -%}<div class="wentz-care-signup-fields v-stack gap-2">{%- endif -%}
         {%- if is_care_newsletter -%}
+          {%- liquid
+            if request.locale.iso_code contains 'pt'
+              assign first_name_label = 'Nome'
+              assign last_name_label = 'Sobrenome'
+            else
+              assign first_name_label = 'First name'
+              assign last_name_label = 'Last name'
+            endif
+          -%}
+          <div class="fieldset-row">
+            {%- render 'input', type: 'text', name: 'contact[first_name]', label: first_name_label, autocomplete: 'given-name' -%}
+            {%- render 'input', type: 'text', name: 'contact[last_name]', label: last_name_label, autocomplete: 'family-name' -%}
+          </div>
           <label style="display: grid; gap: 0.375rem;">
             <span class="text-subdued">{% if request.locale.iso_code contains 'pt' %}Idioma da newsletter{% else %}Newsletter language{% endif %}</span>
             <span class="form-control">
