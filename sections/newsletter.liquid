@@ -40,6 +40,15 @@
       {%- if form.posted_successfully? -%}
         {%- assign success_message = 'general.newsletter.subscribed_successfully' | t -%}
         {%- render 'banner', content: success_message, status: 'success' -%}
+        {%- if template.name == 'page' and template.suffix == 'wentz-care' -%}
+          <p>
+            {%- if request.locale.iso_code contains 'pt' -%}
+              Use o código <strong>WENTZCARE10</strong> para receber 10% de desconto em um pedido online. No checkout, use o mesmo e-mail do cadastro.
+            {%- else -%}
+              Use code <strong>WENTZCARE10</strong> for 10% off one order in our Brazilian online store. At checkout, use the email address you signed up with.
+            {%- endif -%}
+          </p>
+        {%- endif -%}
       {%- else -%}
         {%- if form.errors -%}
           {%- capture error_message -%}{{ form.errors.translated_fields['email'] }} {{ form.errors.messages['email'] }}{%- endcapture -%}
