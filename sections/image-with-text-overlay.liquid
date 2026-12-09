@@ -1,6 +1,43 @@
-{%- if template.name == 'page' and template.suffix == 'wentz-care' -%}
-  {{- 'homepage-banner-link.css' | asset_url | stylesheet_tag -}}
-  <script src="{{ 'homepage-scroll-cue.js' | asset_url }}" defer data-wentz-care></script>
+{%- if template.suffix == 'wentz-care' or page.handle == 'wentz-care' -%}
+  <style>
+    #shopify-section-{{ section.id }} .wentz-care-scroll-cue {
+      position: absolute;
+      grid-area: auto;
+      inset: auto auto calc(16px + env(safe-area-inset-bottom, 0px)) 50%;
+      transform: translateX(-50%);
+      width: 44px;
+      height: 44px;
+      max-width: none;
+      padding: 0;
+      display: grid;
+      place-items: center;
+      color: #fff;
+      z-index: 4;
+      opacity: .8;
+      transition: opacity .3s ease;
+    }
+
+    #shopify-section-{{ section.id }} .wentz-care-scroll-cue:is(:hover, :focus-visible) {
+      opacity: 1;
+    }
+
+    #shopify-section-{{ section.id }} .wentz-care-scroll-cue:focus-visible {
+      outline: 1px solid currentColor;
+      outline-offset: 2px;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      html:has(.wentz-care-scroll-cue) { scroll-behavior: smooth; }
+      #shopify-section-{{ section.id }} .wentz-care-scroll-cue svg {
+        animation: wentz-care-scroll-invite 3s ease-in-out 3;
+      }
+    }
+
+    @keyframes wentz-care-scroll-invite {
+      0%, 65%, 100% { transform: translateY(0); }
+      35% { transform: translateY(4px); }
+    }
+  </style>
 {%- endif -%}
 
 {%- unless section.settings.full_width -%}
@@ -58,6 +95,16 @@
       {%- assign banner_url = section.settings.banner_link -%}
     {%- endif -%}
     {% render 'homepage-banner-link', url: banner_url, label: banner_label %}
+
+
+    {%- if template.suffix == 'wentz-care' or page.handle == 'wentz-care' -%}
+      {%- assign care_template_id = section.id | split: '__' | first -%}
+      <a class="wentz-care-scroll-cue" href="#shopify-section-{{ care_template_id }}__newsletter_zfTApd" aria-label="{% if request.locale.iso_code contains 'pt' %}Rolar até o cadastro{% else %}Scroll to signup{% endif %}">
+        <svg aria-hidden="true" width="24" height="14" viewBox="0 0 24 14" fill="none">
+          <path d="m3 3 9 8 9-8" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    {%- endif -%}
 
     {%- if section.blocks.size > 0 -%}
       {%- assign homepage_banner_buttons = '' -%}
