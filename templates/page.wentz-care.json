@@ -45,7 +45,7 @@
       "settings": {
         "banner_link": "",
         "full_width": true,
-        "allow_transparent_header": false,
+        "allow_transparent_header": true,
         "enable_parallax": false,
         "image_size": "auto",
         "image": "shopify://shop_images/WENTZ-CARE.jpg",
@@ -136,7 +136,7 @@
             "icon_background": "",
             "icon_color": "",
             "title": "CUIDADOS",
-            "content": "<p>Manual de cuidados e conservação dos produtos WENTZ<br/><a href=\"/blogs/cuidados\" title=\"CUIDADOS E CONSERVAÇÃO\">Acessar página</a></p>"
+            "content": "<p>Manual de cuidados e conservação dos produtos<br/><a href=\"/blogs/cuidados\" title=\"CUIDADOS E CONSERVAÇÃO\">Acessar página</a></p>"
           }
         },
         "item_VWJFn4": {
