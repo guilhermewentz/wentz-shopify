@@ -27,7 +27,7 @@
     {%- if section.settings.title != blank or section.settings.content -%}
       <div class="prose">
         {%- if section.settings.title != blank -%}
-          <h2 class="h2">{{ section.settings.title }}</h2>
+          <h2 class="h2 newsletter-content__heading">{{ section.settings.title }}</h2>
         {%- endif -%}
 
         {{- section.settings.content -}}
@@ -52,12 +52,14 @@
           display: none;
         }
 
-        #{{ newsletter_confirmation_id }}:target ~ .wentz-care-signup-fields {
+        #{{ newsletter_confirmation_id }}:target ~ .wentz-care-signup-fields,
+        .newsletter-content:has(#{{ newsletter_confirmation_id }}:target, #{{ newsletter_confirmation_id }}[data-wentz-care-confirmation="complete"]) > .prose > :not(.newsletter-content__heading) {
           display: none;
         }
 
         #{{ newsletter_confirmation_id }} {
           scroll-margin-top: var(--sticky-header-height, 6rem);
+          text-transform: uppercase;
         }
       </style>
     {%- endif -%}
