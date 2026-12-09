@@ -38,7 +38,6 @@
 
     {%- liquid
       assign is_care_newsletter = false
-      assign newsletter_return_to = nil
 
       if template.name == 'page' and template.suffix == 'wentz-care'
         assign is_care_newsletter = true
@@ -46,7 +45,10 @@
       endif
     -%}
 
-    {%- form 'customer', id: newsletter_form_id, class: 'form', return_to: newsletter_return_to -%}
+    {%- form 'customer', id: newsletter_form_id, class: 'form' -%}
+      {%- if is_care_newsletter -%}
+        <input type="hidden" name="return_to" value="{{ newsletter_return_to | escape }}">
+      {%- endif -%}
       {%- if form.posted_successfully? -%}
         {%- assign success_message = 'general.newsletter.subscribed_successfully' | t -%}
         {%- render 'banner', content: success_message, status: 'success' -%}
