@@ -1,5 +1,28 @@
 {%- if template.suffix == 'wentz-care' or page.handle == 'wentz-care' -%}
   <style>
+    #main [id$="__179685489130f2b078"] shopify-forms-embed {
+      --forms-base-font-size: 12px;
+      --forms-heading-font-size: 12px;
+      --heading-font-size: 12px;
+      --forms-body-font: normal 300 12px wentz-light-text, sans-serif;
+      --forms-heading-font: normal 300 12px wentz-light-text, sans-serif;
+      --form-field-border: 0 0 0 1px rgba(26, 26, 26, .12);
+      --form-field-border-focused: 0 0 0 1px rgba(26, 26, 26, .55);
+      --form-field-border-radius: 0px;
+      --button-border-radius: 0px;
+      --form-background-color: transparent;
+      --form-field-padding: 20px;
+      --form-field-padding-top: 26px;
+      --form-field-padding-bottom: 20px;
+      --button-padding: 20px;
+      --forms-accent-color: #1a1a1a;
+      --link-text-color: #1a1a1a;
+    }
+
+    #main:has([id$="__179685489130f2b078"] shopify-forms-embed) > [id$="__newsletter_zfTApd"] {
+      display: none;
+    }
+
     #shopify-section-{{ section.id }} .wentz-care-scroll-cue {
       position: absolute;
       grid-area: auto;
